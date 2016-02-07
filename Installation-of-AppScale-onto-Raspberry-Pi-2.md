@@ -8,6 +8,9 @@ This installation will require the following items:
 * A Raspberry Pi 2 single-board computer
 * A MicroSD memory card with at least 16 Gb of memory
 * A way to communicate with the shell terminal of the Raspberry Pi 2
+    * A USB keyboard
+    * A screen that connects to the HDMI port on the Raspberry Pi 2
+    * Alternatively, you may use an RCA connection to a CRT monitor.  However, you will need a specialized cable to do this.
 * An Internet connection
 * A way to image Ubuntu onto the MicroSD card
     * A separate computer to install additional programs
@@ -60,3 +63,25 @@ Next, open the Win32DiskImager program and write the "2015-04-06-ubuntu-trusty.i
 * Click on the folder icon under the "Image File" label and provide the path to the "2015-04-06-ubuntu-trusty.img" file.
 * Click on the "Write" button.
 * The program will confirm whether you want to write the image onto the MicroSD card.  Click on the "Yes" button.
+* Once the image has been written to the MicroSD card, a "Write Successful." dialog box will appear.  Click on the "OK" button.
+* Click on the "Exit" button of the main Win32DiskImager program to exit.
+
+Lastly, eject the MicroSD card from your computer, and install it into the Raspberry Pi 2.
+
+### First Time running Ubuntu on the Raspberry Pi 2
+
+Prepare the Raspberry Pi 2 to run by plugging in the MicroSD, plugging in an ethernet cable with Internet access to the Raspberry Pi 2, and plugging the cable into the monitor.
+
+The Raspberry Pi 2 must initially be connected to a monitor because the Ubuntu image does not initially ship with the OpenSSH server installed.  As a result, these instruction describe the installation as initially connected to a physical monitor.
+
+While an HDMI monitor may be used, it is also possible to a RCA video monitor by way of a specialized cable.  This cable is available at Fry's and Radio Shack.  However, differing cables yield differing results.  The following part should work.  However, I have not personally tested it.
+
+http://www.frys.com/product/8448138
+
+Initially, on the Ubuntu install for Raspberry Pi 2, the username and password are both set to "ubuntu".  These instructions will assume that this has not changed.  However, it is recommended that the password for all accounts on the Raspberry Pi 2 are changed.
+
+* First, power on the Raspberry Pi 2 by plugging in a MicroUSB power source to the Raspberry Pi 2.
+* From the Ubuntu login screen, login to the computer using the following credentials:
+    * Login: ubuntu
+    * Password: ubuntu
+* Run the following command:
