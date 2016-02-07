@@ -127,12 +127,48 @@ However, this installation will break.  Instead, we will do an initial install o
 $ sudo su
 # cd /root
 # curl -Lo bootstrap.sh http://bootstrap.appscale.com
-# curl -Lo reinstall_script.sh https://raw.githubusercontent.com/lmandres/appscale-raspberry-pi/master/reinstall_script.sh
-# bash bootstrap.sh && bash reinstall_script.sh
+# bash bootstrap.sh
 ```
 
-These commands log the root user into the command shell, and allows it to download the AppScale bootstrap install scripts into the /root directory.  During installation of the "bootstrap.sh" script, the script will fail.  At this point, the "reinstall_script.sh" script will take over the rest of the installation.
+These commands log the root user into the command shell, and allows it to download the AppScale bootstrap install scripts into the /root directory.  During installation of the "bootstrap.sh" script, the script will fail.  At this point, the "reinstall_script.sh" script will take over the rest of the installation.  Enter the following commands:
 
+```
+# curl -Lo reinstall_script.sh https://raw.githubusercontent.com/lmandres/appscale-raspberry-pi/master/reinstall_script.sh
+# bash reinstall_script.sh
+```
+
+### Activating SSH Login for Root
+
+Lastly, we need to activate the SSH login for the root user.  While still logged in as root, issue the following command:
+
+```
+# passwd
+```
+
+You will get prompts to change the password for the root user.  Choose a password and follow these prompts.
+
+You will then need to allow the root user to login using SSH on the computer.  To do this use a text editor to edit the file at /etc/ssh/sshd_config.  An example is to use Nano by issuing the following command:
+
+```
+# nano /etc/ssh/sshd_config
+```
+
+Go to the following line in /etc/ssh/sshd_config:
+
+```
+PermitRootLogin without-password
+```
+
+and change it to read:
+
+```
+PermitRootLogin yes
+```
+Then reboot the computer by entering the following command:
+
+```
+# reboot
+```
 Once the installation has completed, continue with Step 3 of the "Deploying AppScale on Virtualized Clusters" instructions, available at:
 
 https://github.com/AppScale/appscale/wiki/Virtualized-Cluster
