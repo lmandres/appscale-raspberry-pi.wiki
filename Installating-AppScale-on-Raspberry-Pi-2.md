@@ -121,7 +121,7 @@ Instructions for installing AppScale on a Linux machine are provided at:
 
 https://github.com/lmandres/appscale-raspberry-pi/wiki/Virtualized-Cluster
 
-However, this installation will break.  Instead, we will do an initial install of AppScale using the instruction to install onto a Virtualized Cluster, then running a modified script which includes patched to allow the AppScale installation to run to completion.  Issue the following commands:
+However, this installation will break.  Instead, we will do an initial install of AppScale using the instruction to install onto a Virtualized Cluster, then running a modified script which includes patches to allow the AppScale installation to run to completion.  Issue the following commands:
 
 ```
 $ sudo su
