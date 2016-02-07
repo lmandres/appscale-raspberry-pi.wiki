@@ -70,7 +70,7 @@ Lastly, eject the MicroSD card from your computer, and install it into the Raspb
 
 ### First Time running Ubuntu on the Raspberry Pi 2
 
-Prepare the Raspberry Pi 2 to run by plugging in the MicroSD, plugging in an ethernet cable with Internet access to the Raspberry Pi 2, and plugging the cable into the monitor.
+Prepare the Raspberry Pi 2 to run by plugging in the MicroSD, plugging in an ethernet cable with Internet access to the Raspberry Pi 2, plugging in a USB keyboard, and plugging the cable into the monitor.
 
 The Raspberry Pi 2 must initially be connected to a monitor because the Ubuntu image does not initially ship with the OpenSSH server installed.  As a result, these instruction describe the installation as initially connected to a physical monitor.
 
