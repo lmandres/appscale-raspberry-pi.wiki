@@ -97,7 +97,7 @@ $ sudo fdisk /dev/mmcblk0
 Delete the second partition (d, 2), then re-create it using the defaults (n, p, 2, enter, enter), then write and exit (w). Reboot the system by entering the following command:
 
 ```
-sudo reboot
+$ sudo reboot
 ```
 
 Once you have logged in again, enter the following command:
@@ -169,6 +169,7 @@ Then reboot the computer by entering the following command:
 ```
 # reboot
 ```
+
 Once the installation has completed, continue with Step 3 of the "Deploying AppScale on Virtualized Clusters" instructions, available at:
 
 https://github.com/AppScale/appscale/wiki/Virtualized-Cluster
