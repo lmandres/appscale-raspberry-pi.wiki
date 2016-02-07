@@ -133,3 +133,6 @@ $ sudo su
 
 These commands log the root user into the command shell, and allows it to download the AppScale bootstrap install scripts into the /root directory.  During installation of the "bootstrap.sh" script, the script will fail.  At this point, the "reinstall_script.sh" script will take over the rest of the installation.
 
+Once the installation has completed, continue with Step 3 of the "Deploying AppScale on Virtualized Clusters" instructions, available at:
+
+https://github.com/AppScale/appscale/wiki/Virtualized-Cluster
