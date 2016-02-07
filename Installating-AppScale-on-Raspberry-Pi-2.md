@@ -84,8 +84,38 @@ Initially, on the Ubuntu install for Raspberry Pi 2, the username and password a
 * From the Ubuntu login screen, login to the computer using the following credentials:
     * Login: ubuntu
     * Password: ubuntu
-* Run the following command:
+
+Next, you will need to expand the filesystem.  Initially, the filesystem image is around 2Gb.  Since these instructions assume that you are using a 16Gb MicroSD card or larger, we assume that the filesystem needs to be expanded.  Instructions on expanding the filesystem can be found at:
+
+https://wiki.ubuntu.com/ARM/RaspberryPi#Download
+
+Enter the following command:
+
+```
+$ sudo fdisk /dev/mmcblk0
+```
+Delete the second partition (d, 2), then re-create it using the defaults (n, p, 2, enter, enter), then write and exit (w). Reboot the system by entering the following command:
+
+```
+sudo reboot
+```
+
+Once you have logged in again, enter the following command:
+
+```
+$ sudo resize2fs /dev/mmcblk0p2
+```
+
+Next, you will need to update the apt-get repository and install curl by issuing the following commands:
 
 ```
 $ sudo apt-get update
+$ sudo apt-get install curl
 ```
+
+This should result in an Ubuntu system that is 16Gb large with cURL installed.
+
+### Installing AppScale
+
+Instructions for installing AppScale on a Linux machine are provided at:
+
