@@ -119,3 +119,17 @@ This should result in an Ubuntu system that is 16Gb large with cURL installed.
 
 Instructions for installing AppScale on a Linux machine are provided at:
 
+https://github.com/lmandres/appscale-raspberry-pi/wiki/Virtualized-Cluster
+
+However, this installation will break.  Instead, we will do an initial install of AppScale using the instruction to install onto a Virtualized Cluster, then running a modified script which includes patched to allow the AppScale installation to run to completion.  Issue the following commands:
+
+```
+$ sudo su
+# cd /root
+# curl -Lo bootstrap.sh http://bootstrap.appscale.com
+# curl -Lo reinstall_script.sh https://raw.githubusercontent.com/lmandres/appscale-raspberry-pi/master/reinstall_script.sh
+# bash bootstrap.sh && bash reinstall_script.sh
+```
+
+These commands log the root user into the command shell, and allows it to download the AppScale bootstrap install scripts into the /root directory.  During installation of the "bootstrap.sh" script, the script will fail.  At this point, the "reinstall_script.sh" script will take over the rest of the installation.
+
