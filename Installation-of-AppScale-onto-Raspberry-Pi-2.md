@@ -10,9 +10,9 @@ This installation will require the following items:
 * A way to communicate with the shell terminal of the Raspberry Pi 2
 * An Internet connection
 * A way to image Ubuntu onto the MicroSD card
-** A separate computer to install additional programs
-** The SDFormatter program
-** The Win32DiskImager program
+    * A separate computer to install additional programs
+    * The SDFormatter program
+    * The Win32DiskImager program
 * A working power source
 
 These instructions assume that you understand how to:
