@@ -31,12 +31,32 @@ First, we will need to format the MicroSD card.  These instructions will use SDF
 
 https://www.sdcard.org/downloads/formatter_4/
 
-to format the MicroSD card.  Instructions to install SDFormatter are included on the web site above.  Once SDFormatter has been installed onto your computer, format the MicroSD card.  To do this, open the SDFormatter program, 
+Instructions to install SDFormatter are included on the web site above.  Once SDFormatter has been installed onto your computer, format the MicroSD card.  To do this:
 
-The installation image that these instructions use can be downloaded from:
+* Insert the MicroSD card into your separate computer (from the Raspberry Pi 2).
+* Open the SDFormatter program (you may need to give administrator permissions for this application to run).
+* Select the drive of your MicroSD card (make sure this is the drive for the MicroSD card that you are formatting and not other devices that may be plugged in to your computer).
+* Click on the "Format" button.
+* The program will ask for confirmation that you want to format your MicroSD card.  Click on "OK" for both of these dialog boxes.
+* When the program has completed formatting the MicroSD card, click on "OK" on the resulting message box.
+* Exit the SDFormatter program by clicking on the "Exit" button of the main program window.
+
+Once you have formatted the MicroSD card, you will need to download the Win32DiskImager program and install it onto your separate computer (from the Raspberry Pi 2).  The Win32DiskImager installation application can be downloaded from:
+
+http://sourceforge.net/projects/win32diskimager/files/latest/download?source=navbar
+
+Once the Win32DiskImager installation program has been downloaded to your separate computer, double-click the resulting program and run the installer.
+
+The Ubuntu installation image that these instructions use can be downloaded from:
 
 http://www.finnie.org/software/raspberrypi/2015-04-06-ubuntu-trusty.zip
 
-Save the file onto your computer and unzip it.  This should result in a file on your computer named 2015-04-06-ubuntu-trusty.img.
+Save the file onto your computer and unzip it.  This should result in a file on your computer named "2015-04-06-ubuntu-trusty.img".
 
-Next, 
+Next, open the Win32DiskImager program and write the "2015-04-06-ubuntu-trusty.img" file to your MicroSD card.
+
+* Double click on the Win32DiskImager program to run it.  You may need to provide administrator permissions to run the program.
+* Make sure that the device with the MicroSD card is selected under the "Device" label.
+* Click on the folder icon under the "Image File" label and provide the path to the "2015-04-06-ubuntu-trusty.img" file.
+* Click on the "Write" button.
+* The program will confirm whether you want to write the image onto the MicroSD card.  Click on the "Yes" button.
