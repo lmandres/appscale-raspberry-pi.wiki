@@ -1,4 +1,4 @@
-## Installation of AppScale onto Raspberry Pi 2 Ubuntu
+## Installing AppScale on Raspberry Pi 2 Ubuntu
 
 This page provides instructions on installing AppScale onto a Raspberry Pi 2 single-board computer running a fresh installation of Ubuntu 14.04 LTS.
 
@@ -85,3 +85,7 @@ Initially, on the Ubuntu install for Raspberry Pi 2, the username and password a
     * Login: ubuntu
     * Password: ubuntu
 * Run the following command:
+
+```
+$ sudo apt-get update
+```
