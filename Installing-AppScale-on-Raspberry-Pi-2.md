@@ -1,3 +1,7 @@
+_Note: These instructions are not being updated.  If you would like up to date instructions on installing AppScale on Raspberry Pi 2, please refer to the instructions at:_
+
+_https://github.com/AppScale/appscale/wiki/Installing-AppScale-on-Raspberry-Pi-2_
+
 ## Installing AppScale on Raspberry Pi 2 Ubuntu
 
 This page provides instructions on installing AppScale onto a Raspberry Pi 2 single-board computer running a fresh installation of Ubuntu 14.04 LTS.
